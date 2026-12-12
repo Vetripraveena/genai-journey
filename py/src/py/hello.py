@@ -14,7 +14,7 @@ for m in client.models.list():
 model = os.getenv("GEMINI_MODEL")
 resp = client.models.generate_content(
     model=model,
-    contents="Explain what an LLM is in 4 lines, for a JavaScript developer.",
+    contents="Explain what an LLM is in 3 lines, for a JavaScript developer.",
 )
 print("\n", resp.text)
 print("\nTokens:", resp.usage_metadata)
